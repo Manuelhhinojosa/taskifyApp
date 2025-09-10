@@ -14,7 +14,7 @@ Taskiky is a simple yet powerful task management application built with React an
 - HTML
 - Heroku (for deployment)
 
-🔗 **GitHub Repository**: [Taskiky GitHub](https://github.com/Manuelhhinojosa/taskifyApp)  
+
 🌐 **Live Demo**: [Taskiky App](https://taskifymhh.vercel.app)
 
 Made with ❤️ by [Manuel H Hinojosa](https://manuelhinojosa.netlify.app).
